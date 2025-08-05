@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">水平相机</string>
+    <string name="capture_button_alt">拍照按钮</string>
+    <string name="permission_request">需要相机权限才能使用本应用</string>
+    <string name="photo_saved_successfully">照片已保存</string>
+    <string name="photo_capture_failed">拍照失败: %s</string>
+    <string name="angle_incorrect">请将手机完全放平</string>
+</resources>
